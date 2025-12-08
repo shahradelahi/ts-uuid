@@ -6,7 +6,7 @@
 ![npm bundle size](https://img.shields.io/bundlephobia/minzip/@se-oss/uuid)
 [![Install Size](https://packagephobia.com/badge?p=@se-oss/uuid)](https://packagephobia.com/result?p=@se-oss/uuid)
 
-**@se-oss/uuid** is a TypeScript library for generating and working with all modern UUID versions (1, 3, 4, 5, 6, and 7). It is designed to be lightweight, fast, and tree-shakable, making it suitable for any project.
+_@se-oss/uuid_ is a TypeScript library for generating and working with all modern UUID versions (1, 3, 4, 5, 6, and 7). It is designed to be lightweight, fast, and tree-shakable, making it suitable for any project.
 
 ---
 
